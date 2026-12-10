@@ -1,5 +1,7 @@
 # Sentinel
 
+**Live demo:** https://sentinel-sooty-seven.vercel.app/ (account required)
+
 Sentinel is a Security Operations and Incident Response prototype with deterministic investigation logic and a boundary for future AI integration. It is designed around evidence-backed detection, controlled investigation tools, human-approved simulated remediation, and an auditable event trail.
 
 ## Architecture
