@@ -2,7 +2,9 @@
 
 **Live demo:** https://sentinel-sooty-seven.vercel.app/ (account required)
 
-Sentinel is a Security Operations and Incident Response prototype with deterministic investigation logic and a boundary for future AI integration. It is designed around evidence-backed detection, controlled investigation tools, human-approved simulated remediation, and an auditable event trail.
+Sentinel is a Security Operations and Incident Response prototype with deterministic investigation logic and a boundary for future AI integration — the analyst logic running today is deterministic, not a live model. It is designed around evidence-backed detection, controlled investigation tools, human-approved simulated remediation, and an auditable event trail. Remediation is simulated only: it performs no real identity, network or endpoint control.
+
+<!-- Screenshot still to capture from the demo with synthetic data only. -->
 
 ## Architecture
 
