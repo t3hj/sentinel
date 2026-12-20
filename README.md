@@ -4,7 +4,7 @@
 
 Deterministic SOC prototype: fixed rules score simulated attacks 0-100, evidence drives investigation, and humans approve every simulated fix.
 
-![Sentinel demo](docs/sentinel-demo.gif)
+![Sentinel demo](docs/demo.gif)
 
 ## Architecture
 
