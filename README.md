@@ -2,9 +2,9 @@
 
 **Live demo:** https://sentinel-sooty-seven.vercel.app/ (account required)
 
-Sentinel is a Security Operations and Incident Response prototype with deterministic investigation logic and a boundary for future AI integration — the analyst logic running today is deterministic, not a live model. It is designed around evidence-backed detection, controlled investigation tools, human-approved simulated remediation, and an auditable event trail. Remediation is simulated only: it performs no real identity, network or endpoint control.
+Deterministic SOC prototype: fixed rules score simulated attacks 0-100, evidence drives investigation, and humans approve every simulated fix.
 
-<!-- Screenshot still to capture from the demo with synthetic data only. -->
+![Sentinel demo](docs/sentinel-demo.gif)
 
 ## Architecture
 
@@ -12,9 +12,9 @@ Sentinel is a Security Operations and Incident Response prototype with determini
 - Supabase Auth for identity and PostgreSQL for relational security data.
 - Row Level Security protects direct data access.
 - Supabase Edge Functions own simulation, detection/correlation, investigation, status changes, remediation approval, and audit writes.
-- The AI analyst boundary exposes named investigation operations only. It does not receive SQL, shell, filesystem, or service-role credentials.
+- The deterministic analyst boundary exposes named investigation operations only. It does not receive SQL, shell, filesystem, or service-role credentials.
 
-See [docs/architecture.md](docs/architecture.md), [docs/threat-model.md](docs/threat-model.md), and [docs/ai-security.md](docs/ai-security.md).
+See [docs/architecture.md](docs/architecture.md), [docs/threat-model.md](docs/threat-model.md), and [docs/deterministic-analyst.md](docs/ai-security.md).
 
 ## Local setup
 
@@ -78,3 +78,18 @@ The unit tests exercise shared risk scoring and validation. The function typeche
 ## Future improvements
 
 Add realtime event subscriptions, stronger pagination controls, rule management UI, production model-provider integration behind a server-side allowlist, structured test fixtures, function integration tests, and separate FastAPI services when scale or deployment isolation requires it.
+
+## Two-minute test check
+
+No Supabase project or secrets needed for the unit tests:
+
+```bash
+npm ci
+npm test
+```
+
+That runs the deterministic scoring and validation tests in about two minutes.
+
+
+
+
